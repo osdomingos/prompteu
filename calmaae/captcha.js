@@ -194,6 +194,7 @@ async function quantoSabeDeles(botao, br) {
 
     botao.remove();
     br.remove();
+    divCorpo.hidden = true;
 
     const principal = document.getElementById('main');
     const cabeca1 = document.getElementById("cabeca-img1");
