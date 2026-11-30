@@ -10,6 +10,8 @@
 }
 
 #caixa-captcha2 {
+    box-sizing: border-box;
+    max-width: calc(100% - 24px);
     text-align: center;
     margin-top: 20px;
     display: flex;
@@ -18,11 +20,21 @@
 }
 
 #caixa-captcha2 img {
+    display: block;
+    align-self: center;
     width: 270px;
+    max-width: 100%;
+    height: auto;
 }
 
 #corpo {
     flex-direction: column;
+    min-width: 0;
+}
+
+#assistente {
+    min-width: 0;
+    max-width: 100%;
 }
 
 #traducao {
@@ -33,13 +45,28 @@
 }
 
 #cabecas-humanas {
+    box-sizing: border-box;
+    width: min(614px, calc(100% - 20px));
+    min-width: 0;
     margin-top: 5%;
     text-align: center;
     border: 3px solid grey;
 }
 
+.grade-cabecas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+}
+
 .img-cabeca {
-    width: 200px;
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
 }
 
 .img-cabeca:hover {
@@ -48,13 +75,17 @@
 }
 
 .texto-assistente {
-    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     text-align: center;
     padding: 10px;
+    overflow-wrap: anywhere;
 }
 
 .mensagens-caixa {
+    box-sizing: border-box;
     display: flex;
+    min-width: 0;
+    max-width: calc(100% - 40px);
     border: 1px solid lightgrey;
     padding: 10px 20px;
     margin: 20px;
@@ -63,8 +94,17 @@
 .mensagens-maquina {
     font-family: 'Courier New', Courier, monospace;
     font-weight: bold;
+    overflow-wrap: anywhere;
 }
 
-#mensagens-personalidade-sim, #mensagens-personalidade-nao {
+#mensagens-personalidade-sim,
+#mensagens-personalidade-nao {
     cursor: pointer;
+}
+
+@media (max-width: 640px) {
+    #botao-fluencia,
+    #verificar {
+        min-height: 44px;
+    }
 }

@@ -21,7 +21,7 @@
 }
 
 #titulo a:hover {
-    text-decoration:underline;
+    text-decoration: underline;
     color: white;
     background-color: blue;
 }
@@ -29,11 +29,14 @@
 #observacoes {
     margin-top: 20px;
     margin-left: 10px;
+    margin-right: 10px;
+    min-width: 0;
 }
 
-/* #texto-observacoes {
-
-} */
+#observacoes select {
+    box-sizing: border-box;
+    max-width: 100%;
+}
 
 .alien {
     font-family: 'Alien';
@@ -87,4 +90,17 @@
 
 [hidden] {
     display: none !important;
+}
+
+@media (max-width: 640px) {
+    #observacoes select {
+        font-size: 16px;
+    }
+
+    .legenda-alien {
+        box-sizing: border-box;
+        padding-inline: 12px;
+        font-size: clamp(1.1rem, 5vw, 1.65rem);
+        overflow-wrap: anywhere;
+    }
 }
