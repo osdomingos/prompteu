@@ -10,13 +10,13 @@
     <h1 id="titulo"><a href="./calmaae/captcha.html">prompteu</a></h1>
     <script>
         window.addEventListener("pageshow", (evento) => {
-          const navegacao = performance.getEntriesByType("navigation")[0];
-      
-          if (evento.persisted || navegacao?.type === "back_forward") {
-            sessionStorage.clear();
-            window.location.replace("/index.html");
-          }
+            const navegacao = performance.getEntriesByType("navigation")[0];
+
+            if (evento.persisted || navegacao?.type === "back_forward") {
+                sessionStorage.clear();
+                window.location.replace("./index.html");
+            }
         });
-      </script>
+    </script>
 </body>
 </html>

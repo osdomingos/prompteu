@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../../index.css" />
-    <link rel="stylesheet" href="../../estilos/calmaae.css" />
+    <link rel="stylesheet" href="../index.css" />
+    <link rel="stylesheet" href="../estilos/calmaae.css" />
     <title>peraí</title>
   </head>
   <body>
@@ -63,10 +63,10 @@
     <script>
       window.addEventListener("pageshow", (evento) => {
         const navegacao = performance.getEntriesByType("navigation")[0];
-    
+
         if (evento.persisted || navegacao?.type === "back_forward") {
           sessionStorage.clear();
-          window.location.replace("/index.html");
+          window.location.replace("../index.html");
         }
       });
     </script>

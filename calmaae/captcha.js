@@ -192,8 +192,8 @@ async function euSouAlien2(cachorro) {
 async function quantoSabeDeles(botao, br) {
     console.log("O quanto sabe deles?");
 
-    divCorpo.remove(botao);
-    divCorpo.remove(br);
+    botao.remove();
+    br.remove();
 
     const principal = document.getElementById('main');
     const cabeca1 = document.getElementById("cabeca-img1");
@@ -226,7 +226,6 @@ async function quantoSabeDeles(botao, br) {
     for (let i = 0; i < cabecasElemento.length; i++) {
         cabecasElemento[i].addEventListener("click", async () => cabecas(cabecasElemento[i], observacoesCabeca[i]), { once: true });
     }
-
 }
 
 async function cabecas(elemento, observacao) {
@@ -236,7 +235,7 @@ async function cabecas(elemento, observacao) {
     await animarTextoObservacoes(observacao, 50, corFundo);
 
     cabecasHumanas.style.pointerEvents = "auto";
-    
+
     // ADICIONAR ANIMAÇÃO!!!
     elemento.style.border = "none";
     elemento.style.opacity = 0;

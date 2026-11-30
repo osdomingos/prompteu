@@ -1,5 +1,9 @@
 const corpo = document.body;
-const areaRelatorios = document.getElementById("principal");
+
+const areaRelatorios =
+    document.getElementById("principal") ??
+    document.getElementById("corpo");
+
 const relatorioAssistente = document.getElementById("relatorio-assistente");
 const relatorioAlien = document.getElementById("relatorio-alien");
 
@@ -15,7 +19,6 @@ corpo.style.backgroundColor = "#ADE1F7";
 areaRelatorios.style.flexDirection = "column";
 areaRelatorios.style.gap = "40px";
 
-// Preserva as quebras de linha dos textos.
 for (const relatorio of [relatorioAssistente, relatorioAlien]) {
     relatorio.style.width = "80vw";
     relatorio.style.lineHeight = "30px";
@@ -43,9 +46,13 @@ if (jogador) {
             `É muito qualificado, tendo como características (listo): ${listarCaracteristicas}, etc.`;
     }
 
-    const idade = jogador.idade <= 10 ? "claramente não sabe contar" : "bastante novo na escala do universo";
+    const idade = jogador.idade <= 10
+        ? "claramente não sabe contar"
+        : "bastante novo na escala do universo";
 
-    const clima = jogador.clima > 80 || jogador.clima < 20 ? "terrível" : "agradável";
+    const clima = jogador.clima > 80 || jogador.clima < 20
+        ? "terrível"
+        : "agradável";
 
     relatorioAssistente.textContent = `${jogador.nome}.
 
@@ -66,4 +73,5 @@ Mesmo assim, espero que um dia se encontrem. Foi úmido enquanto durou.`;
 
 relatorioAlien.style.color = "#C76E00";
 relatorioAlien.setAttribute("class", "legenda-observacoes");
+relatorioAlien.style.position = "static";
 relatorioAlien.textContent = observacoes.join(" ");

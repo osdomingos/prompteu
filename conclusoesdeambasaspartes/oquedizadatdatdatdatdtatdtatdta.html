@@ -3,27 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../../index.css" />
-    <link rel="stylesheet" href="../../estilos/calmaae.css" />
+    <link rel="stylesheet" href="../index.css" />
+    <link rel="stylesheet" href="../estilos/calmaae.css" />
     <title>relatório final & definitivo</title>
   </head>
   <body>
     <div style="margin-bottom: 100px; text-align: left;" id="principal" class="centralizar espacamento-horizontal">
       <h1 class="legenda-observacoes direita">relatório do assistente</h1>
-        <p id="relatorio-assistente"></p>
+      <p id="relatorio-assistente"></p>
       <h1 class="legenda-observacoes direita">relatório do alien</h1>
-        <p id="relatorio-alien"></p>
+      <p id="relatorio-alien"></p>
     </div>
     <script type="module" src="./oquedizadatdatdatdatdtatdtatdta.js"></script>
     <script>
-        window.addEventListener("pageshow", (evento) => {
-          const navegacao = performance.getEntriesByType("navigation")[0];
-      
-          if (evento.persisted || navegacao?.type === "back_forward") {
-            sessionStorage.clear();
-            window.location.replace("/index.html");
-          }
-        });
-      </script>
+      window.addEventListener("pageshow", (evento) => {
+        const navegacao = performance.getEntriesByType("navigation")[0];
+
+        if (evento.persisted || navegacao?.type === "back_forward") {
+          sessionStorage.clear();
+          window.location.replace("../index.html");
+        }
+      });
+    </script>
   </body>
 </html>

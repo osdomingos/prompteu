@@ -1,5 +1,5 @@
-import pausa from "./pausa";
-import aplicarCor, { claros, medios, escuros } from "./aplicarCor";
+import pausa from "./pausa.js";
+import aplicarCor, { claros, medios, escuros } from "./aplicarCor.js";
 
 export default async function exibirTextoAssistente(elemento, textos, tempoPausa, pausaFinal) {
     const cor = aplicarCor(null, escuros);

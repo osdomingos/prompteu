@@ -3,26 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../../index.css" />
-    <link rel="stylesheet" href="../../estilos/calmaae.css" />
+    <link rel="stylesheet" href="../index.css" />
+    <link rel="stylesheet" href="../estilos/calmaae.css" />
     <title>datadatadatdatdatdtatdat</title>
   </head>
   <body>
     <div id="imagens-nuvem"></div>
     <div id="corpo" class="centralizar espacamento-horizontal">
-        <p id="assistente"></p>
+      <p id="assistente"></p>
     </div>
-    
+
     <script type="module" src="./datadatadatdatdatdtatdat.js"></script>
     <script>
-        window.addEventListener("pageshow", (evento) => {
-          const navegacao = performance.getEntriesByType("navigation")[0];
-      
-          if (evento.persisted || navegacao?.type === "back_forward") {
-            sessionStorage.clear();
-            window.location.replace("/index.html");
-          }
-        });
-      </script>
+      window.addEventListener("pageshow", (evento) => {
+        const navegacao = performance.getEntriesByType("navigation")[0];
+
+        if (evento.persisted || navegacao?.type === "back_forward") {
+          sessionStorage.clear();
+          window.location.replace("../index.html");
+        }
+      });
+    </script>
   </body>
 </html>
