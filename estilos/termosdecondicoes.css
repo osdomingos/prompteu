@@ -1,0 +1,14 @@
+body {
+    background-color: #FAC29D;
+}
+
+#termos-dignahumano {
+    flex-direction: column;
+}
+
+#assinatura-termos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}

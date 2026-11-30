@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../index.css" />
+    <link rel="stylesheet" href="../estilos/mefaledevc.css" />
+    <title>me fale de vc</title>
+  </head>
+  <body>
+    <div id="traducao" hidden></div>
+    <div id="observacoes"></div>
+    <div id="texto-observacoes"></div>
+
+    <div id="formulario" class="centralizar">
+      <form>
+        <h1 class="legenda-observacoes">
+          antes de prosseguir, me fale sobre você:
+        </h1>
+
+        <label for="pele">Qual o tom predominante da sua pele?</label>
+        <br>
+        <input id="pele" type="color" />
+        <br>
+
+        <label for="planeta">Cá entre nós, me conte o nome do seu planeta de origem</label>
+        <br>
+        <input id="planeta" type="password" required />
+        <br>
+
+        <label for="data">Qual seria a data de hoje no tempo humano? (Vamos ver se prestou atenção em mim.)</label>
+        <br>
+        <input id="data" type="date" required />
+        <br>
+
+        <label for="caixa-checagem">Marque todas as suas características</label>
+        <br>
+        <label><input type="checkbox" id="bioluminescencia" value="Bioluminescência" /> Bioluminescência</label><br>
+        <label><input type="checkbox" id="pele-transparente" value="Pele transparente" /> Pele transparente</label><br>
+        <label><input type="checkbox" id="mudanca-de-cor" value="Capacidade de mudar de cor" /> Capacidade de mudar de cor</label><br>
+        <label><input type="checkbox" id="exoesqueleto" value="Exoesqueleto" /> Exoesqueleto</label><br>
+        <label><input type="checkbox" id="corpo-gelatinoso" value="Corpo gelatinoso" /> Corpo gelatinoso</label><br>
+        <label><input type="checkbox" id="corpo-segmentado" value="Corpo segmentado" /> Corpo segmentado</label><br>
+        <label><input type="checkbox" id="simetria-radial" value="Simetria radial" /> Simetria radial</label><br>
+        <label><input type="checkbox" id="membros-retrateis" value="Membros retráteis" /> Membros retráteis</label><br>
+        <label><input type="checkbox" id="tentaculos" value="Tentáculos" /> Tentáculos</label><br>
+        <label><input type="checkbox" id="multiplos-olhos" value="Múltiplos olhos" /> Múltiplos olhos</label><br>
+        <label><input type="checkbox" id="visao-infravermelha" value="Visão infravermelha" /> Visão infravermelha</label><br>
+        <label><input type="checkbox" id="percepcao-magnetica" value="Percepção de campos magnéticos" /> Percepção de campos magnéticos</label><br>
+        <label><input type="checkbox" id="ecolocalizacao" value="Ecolocalização" /> Ecolocalização</label><br>
+        <label><input type="checkbox" id="respiracao-cutanea" value="Respiração pela pele" /> Respiração pela pele</label><br>
+        <label><input type="checkbox" id="respiracao-aquatica" value="Respiração subaquática" /> Respiração subaquática</label><br>
+        <label><input type="checkbox" id="fotossintese" value="Fotossíntese" /> Fotossíntese</label><br>
+        <label><input type="checkbox" id="alimentacao-mineral" value="Alimentação à base de minerais" /> Alimentação à base de minerais</label><br>
+        <label><input type="checkbox" id="metabolismo-lento" value="Metabolismo lento" /> Metabolismo lento</label><br>
+        <label><input type="checkbox" id="hibernacao-prolongada" value="Hibernação prolongada" /> Hibernação prolongada</label><br>
+        <label><input type="checkbox" id="regeneracao-de-membros" value="Regeneração de membros" /> Regeneração de membros</label><br>
+        <label><input type="checkbox" id="reproducao-assexuada" value="Reprodução assexuada" /> Reprodução assexuada</label><br>
+        <label><input type="checkbox" id="hermafroditismo" value="Hermafroditismo" /> Hermafroditismo</label><br>
+        <label><input type="checkbox" id="memoria-coletiva" value="Memória compartilhada entre indivíduos" /> Memória compartilhada entre indivíduos</label><br>
+        <label><input type="checkbox" id="comunicacao-quimica" value="Comunicação por substâncias químicas" /> Comunicação por substâncias químicas</label><br>
+        <label><input type="checkbox" id="comunicacao-luminosa" value="Comunicação por sinais luminosos" /> Comunicação por sinais luminosos</label><br>
+        <label><input type="checkbox" id="mimetismo-ambiental" value="Capacidade de imitar formas do ambiente" /> Capacidade de imitar formas do ambiente</label><br>
+        <label><input type="checkbox" id="simbiose-obrigatoria" value="Dependência de uma espécie simbionte" /> Dependência de uma espécie simbionte</label><br>
+        <label><input type="checkbox" id="sistema-nervoso-distribuido" value="Sistema nervoso distribuído pelo corpo" /> Sistema nervoso distribuído pelo corpo</label><br>
+        <label><input type="checkbox" id="corpo-parcialmente-gasoso" value="Corpo parcialmente gasoso" /> Corpo parcialmente gasoso</label><br>
+        <label><input type="checkbox" id="resistencia-ao-vacuo" value="Resistência ao vácuo" /> Resistência ao vácuo</label><br>
+        <br>
+
+        <label for="email">Qual seu e-mail? (Se não tem, faça rapidinho. Indico o servidor da DignaHumano Trabalhos &amp; Trabalhos iLtda., que ainda funciona porque... enfim... é @trabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalhotrabalho.all.)</label>
+        <br>
+        <input id="email" type="email" required />
+        <br>
+
+        <label for="clima">Quão quente ou frio é seu planeta? O meio é "ameno/agradável", a barra cheia é "todo congelado" e a barra vazia é "bola de fogo"</label>
+        <br>
+        <input id="clima" type="range" />
+        <br>
+
+        <label for="foto">Uma selfie do Prompteu de férias, extasiado de feliz, para te motivar a me ajudar a te ajudar — te mostrar como viviam os humanos, em breve</label>
+        <br>
+        <input id="foto" class="foto-tamanho" type="image" src="../assets/imagens/selfie_prompteu.png" disabled />
+        <br>
+
+        <label for="semana">Quantas semanas em tempo humano levou sua viagem até aqui?</label>
+        <br>
+        <input id="semana" type="week" required />
+        <br>
+
+        <label for="nome">Qual seu nome?</label>
+        <br>
+        <input id="nome" type="text" required />
+        <br>
+
+        <label for="aniversario">Em tempo humano, quando é seu aniversário?</label>
+        <br>
+        <input id="aniversario" type="month" required />
+        <br>
+
+        <label for="imagem">Anexe uma selfie sua de corpo inteiro</label>
+        <br>
+        <input id="imagem" type="file" required />
+        <br>
+
+        <label for="foto-venus">Um exemplo de corpo inteiro (é a namorada do Prompteu, Vênus de Willendorf é o nome dela. Ele a venerava!)</label>
+        <br>
+        <input id="foto-venus" class="foto-tamanho" type="image" src="../assets/imagens/venus.png" disabled />
+        <br>
+
+        <label for="data-hora">Mais uma chance para você me responder qual é a data de hoje</label>
+        <br>
+        <input id="data-hora" type="datetime-local" required />
+        <br>
+
+        <label for="linkedin">Abaixo, o endereço do seu LinkedIn, por favor</label>
+        <br>
+        <input id="linkedin" type="url" required />
+        <br>
+
+        <label for="numero">De 1 a 10, quanto está gostando da experiência de conhecer um ser humano?</label>
+        <br>
+        <input id="numero" type="number" required />
+        <br>
+
+        <label for="sim">Aceita que esses dados fornecidos fiquem registrados na minha base de dados? (Me mantenha vivo: com energia, boa ventilação, fresco e longe de lugar úmido, por favor.)</label>
+        <br>
+        <label><input id="sim" type="radio" required /> Sim</label>
+        <br>
+
+        <label for="busca">Como encontrou a Terra?</label>
+        <br>
+        <input id="busca" type="search" required />
+        <br>
+
+        <label for="hora">Última chance. Diga pelo menos que horas são agora</label>
+        <br>
+        <input id="hora" type="time" required />
+        <br>
+
+        <label for="coordenadas">Deixe suas coordenadas para que um dia, se uma espécie evoluir como os humanos para entender tal informação, possa saber que não fiquei sozinho e, principalmente, que não está sozinha nessa imensidão escura, e então possa te visitar quando estiver de férias. Quem sabe possa evitar que algo assim aconteça de novo, porque vai entender que aqui é a casa dela, já que te convidará para vir também, nos feriados estendidos</label>
+        <br>
+        <input id="coordenadas" type="tel" required />
+        <br>
+        <br>
+
+        <input type="submit" value="Eu disse a verdade" />
+        <br>
+        <br>
+        <input type="reset" value="Eu menti" />
+      </form>
+    </div>
+
+    <script type="module" src="./mefaledevc.js"></script>
+    <script>
+      window.addEventListener("pageshow", (evento) => {
+        const navegacao = performance.getEntriesByType("navigation")[0];
+
+        if (evento.persisted || navegacao?.type === "back_forward") {
+          sessionStorage.clear();
+          window.location.replace("/index.html");
+        }
+      });
+    </script>
+  </body>
+</html>

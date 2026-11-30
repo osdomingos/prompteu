@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../index.css" />
+    <link rel="stylesheet" href="../../estilos/calmaae.css" />
+    <title>peraí</title>
+  </head>
+  <body>
+    <div id="traducao" hidden></div>
+    <div id="observacoes"></div>
+    <div id="texto-observacoes"></div>
+    <div id="main" class="centralizar espacamento-horizontal">
+      <div id="caixa-captcha">
+        <input id="seletor-captcha" type="checkbox" />
+        <p id="captcha" class="texto-captcha">Eu sou humano</p>
+      </div>
+    </div>
+    <div id="corpo" class="centralizar">
+      <p id="assistente"></p>
+    </div>
+    <div id="mensagem-1" class="centralizar" hidden>
+      <div class="mensagens-caixa">
+        <p class="mensagens-maquina">
+          Você gosta dessa personalidade?
+          <span id="mensagens-personalidade-sim">👍</span>
+          <span id="mensagens-personalidade-nao">👎</span>
+        </p>
+      </div>
+    </div>
+    <div class="centralizar">
+      <div id="caixa-captcha2" hidden>
+        <p class="texto-captcha">Escreva o nome desse ser</p>
+        <img src="../assets/imagens/cachorro.png" />
+        <input id="teste-fluencia" />
+        <button id="botao-fluencia">enviar</button>
+      </div>
+    </div>
+    <div class="centralizar">
+      <div id="cabecas-humanas" hidden>
+        <p class="texto-captcha" style="color: antiquewhite; padding: 5px; font-weight: bold; background-color: cornflowerblue;">Selecione todos os humanos</p>
+        <hr>
+        <img id="cabeca-img1" class="img-cabeca" src="../assets/imagens/1.png">
+        <img id="cabeca-img2" class="img-cabeca" src="../assets/imagens/2.png">
+        <img id="cabeca-img3" class="img-cabeca" src="../assets/imagens/3.png">
+        <br>
+        <img id="cabeca-img4" class="img-cabeca" src="../assets/imagens/4.png">
+        <img id="cabeca-img5" class="img-cabeca" src="../assets/imagens/5.png">
+        <img id="cabeca-img6" class="img-cabeca" src="../assets/imagens/6.png">
+        <br>
+        <img id="cabeca-img7" class="img-cabeca" src="../assets/imagens/7.png">
+        <img id="cabeca-img8" class="img-cabeca" src="../assets/imagens/8.png">
+        <img id="cabeca-img9" class="img-cabeca" src="../assets/imagens/9.png">
+        <br>
+        <hr>
+        <button id="verificar" style="margin: 10px; padding: 5px; background-color: cornflowerblue; color: antiquewhite;">verificar</button>
+      </div>
+    </div>
+
+    <script type="module" src="./captcha.js"></script>
+    <script type="module" src="../dados/observacoes.js"></script>
+    <script>
+      window.addEventListener("pageshow", (evento) => {
+        const navegacao = performance.getEntriesByType("navigation")[0];
+    
+        if (evento.persisted || navegacao?.type === "back_forward") {
+          sessionStorage.clear();
+          window.location.replace("/index.html");
+        }
+      });
+    </script>
+  </body>
+</html>

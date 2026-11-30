@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <title>prompteu</title>
+</head>
+<body>
+    <h1 id="titulo"><a href="./calmaae/captcha.html">prompteu</a></h1>
+    <script>
+        window.addEventListener("pageshow", (evento) => {
+          const navegacao = performance.getEntriesByType("navigation")[0];
+      
+          if (evento.persisted || navegacao?.type === "back_forward") {
+            sessionStorage.clear();
+            window.location.replace("/index.html");
+          }
+        });
+      </script>
+</body>
+</html>

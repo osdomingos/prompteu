@@ -1,0 +1,90 @@
+@font-face {
+    font-family: "Alien";
+    src: url("./assets/fontes/alien.ttf") format("truetype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#titulo {
+    padding: 20% 20%;
+    font-size: small;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#titulo a {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+}
+
+#titulo a:hover {
+    text-decoration:underline;
+    color: white;
+    background-color: blue;
+}
+
+#observacoes {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+/* #texto-observacoes {
+
+} */
+
+.alien {
+    font-family: 'Alien';
+}
+
+.legenda-observacoes {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.direita {
+    text-align: right;
+}
+
+.espacamento-horizontal {
+    margin-top: 20%;
+    z-index: 1;
+}
+
+.centralizar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.legenda-alien {
+    position: fixed;
+    top: 5vh;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    font-family: 'Alien';
+    text-align: center;
+    font-size: xx-large;
+    color: #b2f5fe;
+    -webkit-text-stroke: 1px #f07587;
+}
+
+.ativar-animacao-legenda-alien {
+    animation: mover 2s ease-in-out forwards;
+}
+
+@keyframes mover {
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+
+    to {
+        transform: translate(-50vw, -4vh) scale(0);
+    }
+}
+
+[hidden] {
+    display: none !important;
+}

@@ -1,0 +1,70 @@
+.texto-captcha {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-left: 10px;
+}
+
+#caixa-captcha {
+    display: flex;
+    padding: 20px;
+    border: 1px solid grey;
+}
+
+#caixa-captcha2 {
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid grey;
+}
+
+#caixa-captcha2 img {
+    width: 270px;
+}
+
+#corpo {
+    flex-direction: column;
+}
+
+#traducao {
+    position: fixed;
+    inset: 0;
+    background-color: yellow;
+    z-index: 20;
+}
+
+#cabecas-humanas {
+    margin-top: 5%;
+    text-align: center;
+    border: 3px solid grey;
+}
+
+.img-cabeca {
+    width: 200px;
+}
+
+.img-cabeca:hover {
+    border: 5px solid #35B164;
+    filter: hue-rotate(90deg) opacity(60%);
+}
+
+.texto-assistente {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    padding: 10px;
+}
+
+.mensagens-caixa {
+    display: flex;
+    border: 1px solid lightgrey;
+    padding: 10px 20px;
+    margin: 20px;
+}
+
+.mensagens-maquina {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+#mensagens-personalidade-sim, #mensagens-personalidade-nao {
+    cursor: pointer;
+}
